@@ -72,76 +72,67 @@ CodeAlpha-Java-Gradle-Pipeline/
 
 ## ⚙️ Project Implementation
 
-### 1. Clone Repository
+### Step 1: Clone Repository
 
 ```bash
 git clone https://github.com/shubhamasalkar02/CodeAlpha-Java-Gradle-Pipeline.git
 ```
 
-### 2. Navigate to Project
+### Step 2: Navigate to Project
 
 ```bash
 cd CodeAlpha-Java-Gradle-Pipeline
 ```
 
-### 3. Verify Gradle
+### Step 3: Verify Java
 
 ```bash
-./gradlew --version
+java -version
 ```
 
-### 4. Build Java Application
+### Step 4: Build the Project
 
 ```bash
 ./gradlew clean build
 ```
 
-### 5. Run Application
-
-```bash
-./gradlew :app:run
-```
-
-### 6. Execute Unit Tests
-
-```bash
-./gradlew :app:test
-```
-
-### 7. Generate JAR File
-
-```bash
-./gradlew :app:jar
-```
-
-### 8. Verify Build Artifacts
-
-```bash
-ls app/build/libs/
-```
-
-## 🔄 Jenkins CI Pipeline
-
-The Jenkins pipeline automates the Java Gradle build workflow.
-
-**Pipeline Stages:**
-
-1. Checkout
-2. Build
-3. Test
-4. Package
-
-**Expected Pipeline Result:**
-
+**Expected Output:**
 ```text
-Build       SUCCESS
-Test        SUCCESS
-Package     SUCCESS
-
-Finished: SUCCESS
+BUILD SUCCESSFUL
 ```
 
-**Note:** The current Jenkinsfile initializes the Checkout stage using an echo statement. Actual source-code checkout must be configured in Jenkins or added to the Jenkinsfile.
+### Step 5: Run Unit Tests
+
+```bash
+./gradlew test
+```
+
+**Expected Output:**
+```text
+BUILD SUCCESSFUL
+```
+
+### Step 6: Generate JAR File
+
+```bash
+./gradlew jar
+```
+
+### Step 7: Verify JAR File
+
+```bash
+ls -lh app/build/libs/
+```
+
+### Step 8: Run Jenkins Pipeline
+
+1. Open Jenkins: `http://localhost:8080`
+2. Select **CodeAlpha-Java-Gradle-Pipeline**.
+3. Click **Build Now**.
+4. Open **Console Output**.
+5. Verify the pipeline execution status.
+
+**Expected Result:** Gradle Build, Unit Tests and JAR Packaging completed successfully.
 
 ## 📸 Project Screenshots
 
