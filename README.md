@@ -1,24 +1,46 @@
-🚀 CodeAlpha DevOps Internship Project
+🚀 CodeAlpha DevOps Internship – Task 3
 
-Java Application using Gradle & Jenkins CI Pipeline
+☕ Java Application Using Gradle & Jenkins CI Pipeline
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Java-21-orange?style=for-the-badge&logo=openjdk" />
-  <img src="https://img.shields.io/badge/Gradle-8.14.3-02303A?style=for-the-badge&logo=gradle" />
-  <img src="https://img.shields.io/badge/Jenkins-CI%20Pipeline-D24939?style=for-the-badge&logo=jenkins" />
-  <img src="https://img.shields.io/badge/JUnit-Testing-25A162?style=for-the-badge&logo=junit5" />
-  <img src="https://img.shields.io/badge/Build-Success-brightgreen?style=for-the-badge" />
-</p>📌 Project Overview
+  <img src="https://img.shields.io/badge/Java-21-orange?logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/Gradle-Build_Automation-02303A?logo=gradle&logoColor=white" />
+  <img src="https://img.shields.io/badge/Jenkins-CI_Pipeline-D24939?logo=jenkins&logoColor=white" />
+  <img src="https://img.shields.io/badge/JUnit-Testing-25A162?logo=junit5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CodeAlpha-DevOps_Internship-blue" />
+</p><p align="center">
+  <b>Develop | Build | Test | Package | Automate</b>
+</p>---
 
-This project was developed as part of the CodeAlpha DevOps Internship.
+📌 1. Project Overview
 
-The objective of this project is to develop a Java application using Gradle as the build automation tool and integrate Jenkins to automate the build, testing, and packaging process.
+This project demonstrates how to develop, build, test, and package a Java application using Gradle as the build automation tool.
 
-The project demonstrates practical implementation of Java development, Gradle build automation, JUnit testing, JAR generation, and Jenkins Continuous Integration (CI).
+The project also integrates Jenkins to automate the application build, unit testing, and JAR packaging process through a CI pipeline.
 
 The application displays a custom welcome message along with Java version, build tool information, and execution status.
 
-🛠️ Technologies Used
+Internship: CodeAlpha – DevOps Internship
+Task: Task 3 – Java Application Using Gradle
+Project Type: Hands-on DevOps & Build Automation Project
+Author: Shubham Asalkar
+
+---
+
+⭐ 2. Project Highlights
+
+- ☕ Developed a Java application using Java 21.
+- ⚙️ Configured Gradle for build automation.
+- 🧪 Executed unit tests using JUnit.
+- 📦 Generated an executable application JAR package.
+- 📚 Managed project dependencies using Gradle.
+- 🔄 Integrated Jenkins Declarative Pipeline.
+- 🏗️ Automated Build, Test, and Package stages.
+- ✅ Successfully executed the Jenkins CI pipeline.
+
+---
+
+🛠️ 3. Technologies & Tools
 
 Technology| Purpose
 Java 21| Application Development
@@ -26,35 +48,45 @@ Gradle 8.14.3| Build Automation
 Jenkins| CI Pipeline Automation
 JUnit 5| Unit Testing
 Git| Version Control
-GitHub| Source Code Management
-Ubuntu WSL| Development Environment
+GitHub| Source Code Hosting
+Ubuntu WSL| Linux Development Environment
 
-🏗️ Project Architecture
+---
 
-The project follows a simple Java application build and CI automation workflow.
+🏗️ 4. Project Architecture
 
-       Java Source Code
-              |
-              ▼
-       Gradle Build Tool
-              |
-       ┌──────┴──────┐
-       ▼             ▼
-   Unit Testing   Application
-    (JUnit)        Build
-       |             |
-       └──────┬──────┘
-              |
-              ▼
-         JAR Packaging
-              |
-              ▼
-       Jenkins CI Pipeline
-              |
-              ▼
-       Successful Build
+             Developer
+                 |
+                 v
+           Java Source Code
+                 |
+                 v
+           Gradle Build Tool
+                 |
+        +--------+--------+
+        |        |        |
+        v        v        v
+      Build    Testing  Dependencies
+        |      (JUnit)     |
+        +--------+--------+
+                 |
+                 v
+            JAR Packaging
+                 |
+                 v
+          Jenkins CI Pipeline
+                 |
+          +------+------+------+
+          |      |      |      |
+          v      v      v      v
+       Checkout Build  Test  Package
+                 |
+                 v
+          BUILD SUCCESSFUL
 
-📂 Project Structure
+---
+
+📁 5. Project Structure
 
 CodeAlpha_Java_Gradle/
 │
@@ -75,21 +107,22 @@ CodeAlpha_Java_Gradle/
 ├── gradle/
 │   └── wrapper/
 │
+├── Jenkinsfile
 ├── gradlew
 ├── gradlew.bat
-├── Jenkinsfile
 ├── gradle.properties
 ├── settings.gradle.kts
+├── .gitattributes
 ├── .gitignore
 └── README.md
 
-⚙️ Project Implementation
+---
 
-1. Java Application Development
+⚙️ 6. Java Application Configuration
 
-Created a Java application with a custom greeting message and application details.
+Created a Java application with a custom greeting method and application information.
 
-Application Output:
+Application Output
 
 ================================
 Welcome to CodeAlpha Java Gradle Application!
@@ -98,82 +131,152 @@ Java Version : 21
 Build Tool   : Gradle
 Status       : Running Successfully!
 
-2. Gradle Build Automation
+Application Features
 
-Used Gradle to automate the compilation and build process.
+- Custom welcome message.
+- Java version information.
+- Gradle build tool information.
+- Successful execution status.
 
-Build Command:
+---
+
+🚀 7. Gradle Build & Execution
+
+Step 1: Check Gradle Version
+
+./gradlew --version
+
+Step 2: Build the Application
 
 ./gradlew clean build
 
-This command cleans previous build files, compiles the application, executes tests, and generates build outputs.
+Step 3: Run the Java Application
 
-3. Unit Testing using JUnit
+./gradlew run
 
-Implemented unit testing using JUnit to verify application functionality.
-
-Test Command:
+Step 4: Execute Unit Tests
 
 ./gradlew test
 
-4. JAR Packaging
-
-Generated the Java application JAR file using Gradle.
-
-Command:
+Step 5: Generate JAR Package
 
 ./gradlew jar
 
-The generated JAR file is available inside:
+Step 6: View Generated JAR File
 
-app/build/libs/
+ls -lh app/build/libs/
 
-5. Dependency Management
-
-Used Gradle dependency management to inspect project dependencies.
-
-Command:
+Step 7: View Project Dependencies
 
 ./gradlew dependencies
 
-🔄 Jenkins CI Pipeline
+---
 
-Integrated Jenkins to automate the Java application build workflow.
+📦 8. JAR Packaging & Build Artifacts
 
-The pipeline contains the following stages:
+Gradle generates the Java application JAR file after successful compilation and packaging.
+
+Generated Artifact Location:
+
+app/build/libs/
+
+The generated JAR can be used as a packaged application artifact.
+
+---
+
+🔄 9. Jenkins CI Pipeline Integration
+
+Integrated Jenkins to automate the Gradle build workflow.
+
+Jenkins Pipeline Stages
 
 Stage| Description
 Checkout| Pipeline initialization
-Build| Gradle clean build
-Test| JUnit test execution
-Package| JAR generation
+Build| Executes Gradle clean build
+Test| Executes JUnit unit tests
+Package| Generates the JAR package
 
-Pipeline Execution Flow:
+Jenkins Pipeline Execution Flow
 
-       Jenkins Pipeline
-              |
-              ▼
-          Checkout
-              |
-              ▼
-            Build
-              |
-              ▼
-             Test
-              |
-              ▼
-           Package
-              |
-              ▼
-       BUILD SUCCESSFUL
+          Jenkins Dashboard
+                 |
+                 v
+          Pipeline Started
+                 |
+                 v
+              Checkout
+                 |
+                 v
+               Build
+                 |
+                 v
+                Test
+                 |
+                 v
+              Package
+                 |
+                 v
+          BUILD SUCCESSFUL
 
-Final Pipeline Status: SUCCESS ✅
+Jenkins Pipeline Result
 
-All four pipeline stages completed successfully.
+- ✅ Checkout – Successful
+- ✅ Build – Successful
+- ✅ Test – Successful
+- ✅ Package – Successful
 
-📸 Project Screenshots
+Final Status: SUCCESS
 
-Screenshots will demonstrate the Java application, Gradle build process, testing, packaging, and Jenkins pipeline execution.
+---
+
+🧪 10. Testing & Verification
+
+The project was verified using Gradle commands and Jenkins pipeline execution.
+
+Test| Command| Expected Result
+Gradle Build| "./gradlew clean build"| BUILD SUCCESSFUL
+Application Run| "./gradlew run"| Application Output
+Unit Testing| "./gradlew test"| Tests Passed
+JAR Packaging| "./gradlew jar"| JAR Generated
+Dependencies| "./gradlew dependencies"| Dependency Report
+
+---
+
+🛠️ 11. Troubleshooting & Problem Solving
+
+During Jenkins integration, some configuration and permission issues were encountered and resolved.
+
+Issue 1: Jenkins Permission Denied
+
+Problem: Jenkins could not access the project directory and create temporary files.
+
+Solution: Configured project directory ownership for the Jenkins service user and moved the project into the Jenkins-accessible directory.
+
+Issue 2: Gradle Task Not Found
+
+Problem: Jenkins used a different Gradle installation instead of the project's configured Gradle version.
+
+Solution: Used the project's Gradle Wrapper ("./gradlew") to execute the build, test, and packaging commands.
+
+Final Result: Jenkins successfully executed all four pipeline stages.
+
+---
+
+🔐 12. Build Automation Best Practices
+
+- ✅ Use Gradle Wrapper for consistent Gradle versions.
+- ✅ Maintain a structured Java project layout.
+- ✅ Use unit tests to verify application functionality.
+- ✅ Keep build configuration under version control.
+- ✅ Automate repetitive build and testing tasks.
+- ✅ Use Jenkins to standardize CI execution.
+- ✅ Exclude temporary build files and local caches from Git.
+
+---
+
+📸 13. Project Screenshots
+
+The following screenshots demonstrate the Gradle build, application execution, testing, packaging, dependency management, and Jenkins CI pipeline.
 
 1. Gradle Build Success
 
@@ -211,48 +314,33 @@ Screenshots will demonstrate the Java application, Gradle build process, testing
 
 "Jenkins Console Success" (screenshots/Jenkins-Console-Success.png)
 
-🛠️ Troubleshooting
+---
 
-During Jenkins integration, permission and Gradle configuration issues were encountered.
+🎓 14. Learning Outcomes
 
-Issue 1: Jenkins Permission Denied
+Through this hands-on project, I gained practical experience in:
 
-- Jenkins service user could not access the project directory.
-- Resolved by configuring project ownership and permissions for the Jenkins user.
+- Java application development using Java 21.
+- Gradle build automation and dependency management.
+- Unit testing using JUnit.
+- JAR packaging and build artifacts.
+- Jenkins Declarative Pipeline configuration.
+- CI automation using Jenkins and Gradle Wrapper.
+- Linux permissions and troubleshooting.
+- Git and GitHub version control.
 
-Issue 2: Gradle Task Not Found
+---
 
-- Jenkins initially used a different Gradle installation.
-- Resolved by using the project's Gradle Wrapper ("./gradlew").
-
-Result: Jenkins successfully executed the build, test, and packaging stages.
-
-⭐ Key Highlights
-
-- Developed a Java 21 application.
-- Implemented Gradle build automation.
-- Executed unit tests using JUnit.
-- Generated an application JAR package.
-- Integrated Jenkins for CI automation.
-- Successfully executed all four Jenkins pipeline stages.
-- Managed project source code using Git and GitHub.
-
-🎓 Internship Details
-
-Internship: CodeAlpha DevOps Internship
-Project: Java Application using Gradle
-Domain: DevOps & Build Automation
-
-🚀 Future Improvements
-
-- Configure Jenkins Pipeline directly from GitHub SCM.
-- Implement GitHub Webhooks for automatic builds.
-- Add automated code quality and security checks.
-- Extend the pipeline with automated deployment.
-
-👨‍💻 Author
+👨‍💻 15. About the Developer
 
 Shubham Asalkar
+
+🎓 B.Sc. Computer Science
+☁️ DevOps & AWS Cloud Enthusiast
+🚀 Aspiring DevOps Engineer
+
+Internship: CodeAlpha – DevOps Internship
+Project: Task 3 – Java Application Using Gradle
 
 GitHub: "shubhamasalkar02" (https://github.com/shubhamasalkar02)
 
@@ -263,7 +351,7 @@ LinkedIn: "Connect with me" (https://www.linkedin.com/in/shubham-asalkar-2232812
 ---
 
 <p align="center">
-  ⭐ If you find this project useful, consider giving it a star!
+  ⭐ Built as a hands-on Java & DevOps learning project ⭐
 </p><p align="center">
-  **Built with Java, Gradle & Jenkins | CodeAlpha DevOps Internship**
+  <b>Develop | Automate | Test | Deliver</b>
 </p>
