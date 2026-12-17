@@ -146,25 +146,25 @@ Finished: SUCCESS
 ## 📸 Project Screenshots
 
 ### 1. Java Application Output
-![Java Application](screenshots/Application-Output.png)
+![Java Application](Screenshots/Application-Output.png)
 
 ### 2. Gradle Build Success
-![Gradle Build](screenshots/Build-Successfull.png)
+![Gradle Build](Screenshots/Build-Successfull.png)
 
 ### 3. JUnit Test Success
-![JUnit Test](screenshots/Test-Successful.png)
+![JUnit Test](Screenshots/Test-Successful.png)
 
 ### 4. JAR File Generation
-![JAR File](screenshots/JAR-File.png)
+![JAR File](Screenshots/JAR-File.png)
 
 ### 5. Jenkins Console Output
-![Jenkins Console](screenshots/Jenkins-Console-Success.png)
+![Jenkins Console](Screenshots/Jenkins-Console-Success.png)
 
 ### 6. Jenkins Dashboard
-![Jenkins Dashboard](screenshots/Jenkins-Dashboard.png)
+![Jenkins Dashboard](Screenshots/Jenkins-Dashboard.png)
 
 ### 7. Jenkins Pipeline Success
-![Jenkins Pipeline](screenshots/Jenkins-Pipeline-Success.png)
+![Jenkins Pipeline](Screenshots/Jenkins-Pipeline-Success.png)
 
 
 
