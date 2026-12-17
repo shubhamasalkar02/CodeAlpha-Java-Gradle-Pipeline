@@ -146,10 +146,10 @@ Finished: SUCCESS
 ## 📸 Project Screenshots
 
 ### 1. Java Application Output
-![Java Application](Screenshots/Application-Output.png)
+![Java Application](Screenshots/Application_Output.png)
 
 ### 2. Gradle Build Success
-![Gradle Build](Screenshots/Build-Successfull.png)
+![Gradle Build](Screenshots/Build_Successfull.png)
 
 ### 3. JUnit Test Success
 ![JUnit Test](Screenshots/Test-Successful.png)
