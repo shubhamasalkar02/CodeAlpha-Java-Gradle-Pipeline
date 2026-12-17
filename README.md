@@ -51,23 +51,36 @@ It focuses on build automation, unit testing, JAR packaging, and essential DevOp
 
 ```text
 CodeAlpha-Java-Gradle-Pipeline/
-|
-|-- app/
-|   |-- src/
-|   |   |-- main/java/
-|   |   |-- test/java/
-|   |
-|   |-- build.gradle.kts
-|
-|-- gradle/
-|   |-- wrapper/
-|
-|-- Jenkinsfile
-|-- gradlew
-|-- gradlew.bat
-|-- settings.gradle.kts
-|-- gradle.properties
-|-- README.md
+│
+├── Screenshots/
+│
+├── app/
+│   ├── src/
+│   │   ├── main/
+│   │   │   └── java/
+│   │   │       └── org/example/
+│   │   │           └── App.java
+│   │   │
+│   │   └── test/
+│   │       └── java/
+│   │           └── org/example/
+│   │               └── AppTest.java
+│   │
+│   └── build.gradle.kts
+│
+├── gradle/
+│   └── wrapper/
+│       ├── gradle-wrapper.jar
+│       └── gradle-wrapper.properties
+│
+├── .gitattributes
+├── .gitignore
+├── Jenkinsfile
+├── README.md
+├── gradle.properties
+├── gradlew
+├── gradlew.bat
+└── settings.gradle.kts
 ```
 
 ## ⚙️ Project Implementation
