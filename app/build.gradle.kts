@@ -38,7 +38,13 @@ java {
     }
 }
 
+
 application {
-    // Define the main class for the application.
-    mainClass = "org.example.App"
+    mainClass.set("org.example.App")
+}
+
+tasks.jar {
+    manifest {
+        attributes["Main-Class"] = "org.example.App"
+    }
 }

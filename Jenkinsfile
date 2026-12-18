@@ -4,25 +4,33 @@ pipeline {
     stages {
         stage('Checkout') {
             steps {
-                echo 'Checking out Java Gradle project'
+                checkout scm
             }
         }
 
         stage('Build') {
             steps {
-                sh 'gradle clean build'
+                sh 'chmod +x gradlew'
+                sh './gradlew clean build'
             }
         }
 
         stage('Test') {
             steps {
-                sh 'gradle test'
+                junit 'app/build/test-results/test/*.xml'
             }
         }
 
         stage('Package') {
             steps {
-                sh 'gradle jar'
+                sh './gradlew jar'
+            }
+        }
+
+        stage('Archive Artifacts') {
+            steps {
+                archiveArtifacts artifacts: 'app/build/libs/*.jar',
+                                 fingerprint: true
             }
         }
     }
@@ -33,6 +41,9 @@ pipeline {
         }
         failure {
             echo 'Pipeline Failed!'
+        }
+        always {
+            echo 'Pipeline Execution Completed.'
         }
     }
 }
