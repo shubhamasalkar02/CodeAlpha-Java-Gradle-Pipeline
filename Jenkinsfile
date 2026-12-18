@@ -33,6 +33,19 @@ pipeline {
                                  fingerprint: true
             }
         }
+
+        stage('Docker Build') {
+            steps {
+                sh 'docker build -t codealpha-java-gradle .'
+            }
+        }
+
+        stage('Docker Deploy') {
+            steps {
+                sh 'docker rm -f codealpha-java-container || true'
+                sh 'docker run --name codealpha-java-container codealpha-java-gradle'
+            }
+        }
     }
 
     post {
