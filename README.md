@@ -74,7 +74,7 @@ It focuses on build automation, unit testing, JAR packaging, Docker containeriza
       Pipeline Success
 
 ## 📂 Project Structure
-
+```text
 CodeAlpha-Java-Gradle-Pipeline/
 │
 ├── Screenshots/
@@ -107,7 +107,7 @@ CodeAlpha-Java-Gradle-Pipeline/
 ├── gradlew
 ├── gradlew.bat
 └── settings.gradle.kts
-
+```
 ## ⚙️ Project Implementation
 
 ### Step 1: Clone Repository
